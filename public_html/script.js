@@ -69,11 +69,12 @@ function afficherTaches() {
         liste.appendChild(element);
     });
 
+
     const terminees = taches.filter(t => t.terminee).length;
 
-    document.getElementById("compteur").textContent =
-        taches.length + " tâche(s) - " +
-        terminees + " terminée(s)";
+document.getElementById("compteur").textContent =
+    taches.length + " tâche(s) - " +
+    terminees + " terminée(s)";
 }
 
 // Ajouter avec la touche Entrée
