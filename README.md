@@ -1,4 +1,3 @@
-
 # GestionTaches
 
 ## Contexte du projet
@@ -27,8 +26,8 @@ quotidiennes et apprendre à utiliser Git et GitHub.
 - GitHub
 
 ## Lancement du projet
-Ouvrir le fichier public_html/index.html dans un navigateur.
+Ouvrir le fichier `src/index.html` dans un navigateur.
+Les fichiers `index.html`, `style.css` et `script.js` doivent rester dans le même dossier.
 
 ## Auteur
 Thimeo Bouchet
-
